@@ -38,19 +38,18 @@ The application focuses on implementing essential user management operations wit
 
 ### 1. Home Page
 
-Add your home page screenshot here.
+
 
 ### 2. User Registration Page
 
-Add your registration page screenshot here.
 
 ### 3. User Profile Page
 
-Add your user profile screenshot here.
+
 
 ## Project Structure
 
-```text
+
 UserRegistrationManagementSystem/
 │
 ├── src/
